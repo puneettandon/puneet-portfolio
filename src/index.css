@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* fancy utilities */
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+.chip {
+  @apply px-3 py-1 rounded-full text-sm glass;
+}
+.container-slim {
+  @apply max-w-6xl mx-auto px-4;
+}
